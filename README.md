@@ -1,10 +1,8 @@
 <div align="center">
 
-<!-- Animated Typing Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4f46e5,50:06b6d4,100:7c3aed&height=170&section=header&text=Hi%20there,%20I'm%20Janailson%20Cunha!&fontSize=38&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Computer%20Science%20Student%20%40%20UFPE%20%7C%20AI%20%26%20Data%20Science&descAlignY=62&descSize=16" width="100%" />
-
-<!-- Animated Subtext -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1000&color=6366F1&center=true&vCenter=true&width=620&lines=Welcome+to+my+GitHub!;Machine+Learning+%26+Deep+Learning;Data+Science+%26+Computer+Vision;Building+data-driven+solutions+at+CIn-UFPE" alt="Typing SVG" />
+<!-- Animated Header -->
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=40&duration=2500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=760&height=70&lines=Hi+there%2C+I'm+Janailson+Cunha!;Welcome+to+my+GitHub!" width="100%" alt="Header" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=6366F1&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%40+CIn-UFPE;Machine+Learning+%26+Deep+Learning;Data+Science+%26+Computer+Vision;Building+data-driven+solutions" alt="Subtext" />
 
 <br/><br/>
 
@@ -113,5 +111,5 @@ activities:
 </div>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=janailsinho&theme=tokyo-night&hide_border=true&bg_color=0d1117" alt="Contribution Graph" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=janailsinho&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
