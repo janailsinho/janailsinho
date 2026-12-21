@@ -27,7 +27,7 @@
   <img src="https://img.shields.io/badge/PORTFOLIO-janailsinho.github.io-6366F1?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
 </a>
 <a href="https://docs.google.com/document/d/1NeinSTa69Nrsmwsq-zsn4ouBKEvTgxcRYjdmpHZoEcU/preview">
-  <img src="https://img.shields.io/badge/RESUME-LIVE-06B6D4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" />
+  <img src="https://janailsinho.github.io/portfolio_de_projetos/Janailson-Cunha_CV_PT.pdf" />
 </a>
 
 </div>
