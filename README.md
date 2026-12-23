@@ -34,40 +34,6 @@
 
 ---
 
-```yaml
-name: José Janailson de Arruda Cunha
-role: Computer Science Student | AI & Data Science
-located_in: Recife, Pernambuco, Brazil
-portfolio: https://janailsinho.github.io/portfolio_de_projetos/
-
-education:
-  - "B.Sc. in Computer Science, CIn-UFPE (started 2024 | 9 semesters)"
-  - "Relevant coursework: Machine Learning & Data Science, Algorithms,"
-    "Statistics & Probability, Linear Algebra, Neural Networks,"
-    "Deep Learning & Generative AI"
-
-fields_of_interest:
-  - "Machine Learning"
-  - "Deep Learning"
-  - "Data Science"
-  - "Computer Vision"
-  - "Time Series Forecasting"
-  - "Generative AI & Conversational Systems"
-
-recent_projects:
-  - "Ensaio de Machine Learning: comparative study of classification, regression & clustering"
-  - "Predição de Desfechos Cardiovasculares: risk classification with SMOTE & Optuna"
-  - "Previsão de Preço de Bitcoin com LSTM: multivariate time series forecasting (2017-2023)"
-  - "Previsão de Churn em Telecomunicações: ML classifiers & Neural Networks"
-  - "Identificação de Incêndios com Deep Learning: computer vision fire detection with PyTorch"
-
-activities:
-  - "EnvelheSer Digital (UFPE): university outreach project"
-  - "CIn-UFPE events and seminars in Computer Science"
-```
-
----
-
 ### 🚀 My Tech Stack
 
 <div align="center">
@@ -78,6 +44,7 @@ activities:
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
@@ -91,7 +58,10 @@ activities:
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
