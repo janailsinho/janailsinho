@@ -2,7 +2,7 @@
 
 <!-- Animated Header -->
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=40&duration=2500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=760&height=70&lines=Hi+there%2C+I'm+Janailson+Cunha!;Welcome+to+my+GitHub!" width="100%" alt="Header" />
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=6366F1&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%40+CIn-UFPE;Machine+Learning+%26+Deep+Learning;Data+Science+%26+Computer+Vision;Building+data-driven+solutions" alt="Subtext" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1000&color=6366F1&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%40+CIn-UFPE;AI+Agents+%26+RAG+Systems;Machine+Learning+%26+Deep+Learning;Data+Science+%26+Computer+Vision" alt="Subtext" />
 
 <br/><br/>
 
@@ -50,6 +50,9 @@
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
 ![Optuna](https://img.shields.io/badge/Optuna-1C4ED8?style=for-the-badge&logo=optuna&logoColor=white)
+![Agno](https://img.shields.io/badge/Agno-6366F1?style=for-the-badge&logo=probot&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logo=lightning&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-RAG-8B5CF6?style=for-the-badge&logo=databricks&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
@@ -57,8 +60,10 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 ![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)
